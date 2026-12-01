@@ -249,17 +249,17 @@
   }
  },
  "on_course": {
-  "source": "PGA Tour season statistics, pgatour.com, Butterfield Bermuda Championship, Oct 25",
-  "read": "2026-11-01",
+  "source": "PGA Tour season statistics, pgatour.com",
+  "read": "2026-12-01",
   "stats": {
-   "driving_distance_yd": 306.2,
-   "driving_accuracy_pct": 61.72,
-   "gir_pct": 66.73,
+   "driving_distance_yd": 305.1,
+   "driving_accuracy_pct": 63.21,
+   "gir_pct": 67.14,
    "putting_average": 1.756,
-   "putts_per_round": 28.96,
-   "scoring_average": 70.884,
-   "scrambling_pct": 59.35,
-   "gir_from_fairway_pct": 77.93
+   "putts_per_round": 28.98,
+   "scoring_average": 70.933,
+   "scrambling_pct": 59.44,
+   "gir_from_fairway_pct": 78.12
   }
  }
 }
