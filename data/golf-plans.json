@@ -1,5 +1,44 @@
 [
  {
+  "date": "2026-12-08",
+  "time": "18:30",
+  "type": "gapping",
+  "location": "The Reserve Indoor Golf Club",
+  "benchmark": false,
+  "focus": "Measure the bag",
+  "blocks": [
+   {
+    "balls": 35,
+    "title": "Technical: Pause at the top (Harmon)",
+    "club": "8i",
+    "detail": "8-iron only. Swing to the top, stop, then hit the shot. Every ball.",
+    "target": null
+   },
+   {
+    "balls": 8,
+    "title": "Pw"
+   },
+   {
+    "balls": 8,
+    "title": "50°"
+   },
+   {
+    "balls": 8,
+    "title": "54°"
+   },
+   {
+    "balls": 8,
+    "title": "58°"
+   },
+   {
+    "balls": 8,
+    "title": "9i"
+   }
+  ],
+  "note": "Pause at the top (Harmon) first, then the clubs. A measurement session, not a practice one: not measured in four weeks: Dr, 3w, 2i, 4i, 5i, 6i, 7i, 8i, 9i, Pw, 50°, 54°, 58°. Full swings at one target, same ball, and read the median rather than your best. 40 balls, scoring clubs first, so the clubs that set your approach yardages are done even if you stop early. What comes out of it is a carry table you can trust on the course. Next measuring session: 8i, 7i, 6i, 5i, 4i, 3w, Dr, 2i.",
+  "status": "planned"
+ },
+ {
   "date": "2026-12-07",
   "time": "18:30",
   "type": "gapping",
