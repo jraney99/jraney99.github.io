@@ -1,6 +1,6 @@
 {
-  "balls_30d": 721,
-  "balls_total": 802,
+  "balls_30d": 224,
+  "balls_total": 841,
   "clubs": [
     {
       "attack": 5.0,
@@ -289,43 +289,43 @@
     "clubs": [
       {
         "club": "58\u00b0",
-        "now_label": "measured Nov 24",
+        "now_label": "measured Nov 29",
         "rows": [
           {
             "label": "Carry",
-            "now": 38.2,
-            "then": 92.3,
+            "now": 161.4,
+            "then": 38.2,
             "unit": "yd"
           },
           {
             "label": "Ball speed",
-            "now": 46.5,
-            "then": 79.4,
+            "now": 115.1,
+            "then": 46.5,
             "unit": "mph"
           },
           {
             "label": "Launch",
-            "now": 27.0,
-            "then": 27.6,
+            "now": 17.3,
+            "then": 27.0,
             "unit": "\u00b0"
           },
           {
             "label": "Spin",
-            "now": 7493.9,
-            "then": 10782.5,
+            "now": 5809.0,
+            "then": 7493.9,
             "unit": "rpm"
           },
           {
             "label": "Curve, either way",
-            "now": 0.3,
-            "then": 1.1,
+            "now": 7.0,
+            "then": 0.3,
             "unit": "yd"
           }
         ],
-        "sentence": "33 mph less ball speed than when measured Nov 20; spun 3,290 rpm less, and carried 54 yd less.",
-        "short": null,
-        "then_label": "when measured Nov 20",
-        "title": "58\u00b0: measured Nov 24 against when measured Nov 20"
+        "sentence": "69 mph more ball speed than when measured Nov 24; launched 9.7\u00b0 lower with 1,680 rpm less spin, curved 7 yd more, and carried 123 yd farther.",
+        "short": "Your 3 shortest shots (73, 92, 92 yd) all left at 67 to 79mph, against 115mph for the session.",
+        "then_label": "when measured Nov 24",
+        "title": "58\u00b0: measured Nov 29 against when measured Nov 24"
       },
       {
         "club": "8i",
@@ -397,7 +397,7 @@
       "title": "Driver: Nov 19 against your measuring day (Oct 29)"
     }
   },
-  "generated": "2026-11-29",
+  "generated": "2026-12-14",
   "problems": [],
   "session_stats": [
     {
@@ -1325,9 +1325,43 @@
       ],
       "date": "2026-11-24",
       "id": "1b69bb452b86"
+    },
+    {
+      "clubs": [
+        {
+          "attack": -5.0,
+          "ball_speed": 115.1,
+          "carry": 161,
+          "carry_best": 182.2,
+          "carry_spread": 37.8,
+          "club": "58\u00b0",
+          "club_speed": 85.7,
+          "corridor_pct": 36,
+          "last": "2026-11-29",
+          "launch": 17.3,
+          "n": 39,
+          "order": 62,
+          "path": -3.0,
+          "side_bias": "left",
+          "side_spread": 14.3,
+          "smash": 1.37,
+          "spin": 5809,
+          "thin": false,
+          "total": 170
+        }
+      ],
+      "date": "2026-11-29",
+      "id": "abf96447ffe8"
     }
   ],
   "sessions": [
+    {
+      "balls": 39,
+      "date": "2026-11-29",
+      "grade": null,
+      "id": "abf96447ffe8",
+      "label": "58\u00b0 block"
+    },
     {
       "balls": 30,
       "date": "2026-11-24",
@@ -1621,37 +1655,10 @@
       },
       "id": "d33d5e473a82",
       "label": "Mixed session"
-    },
-    {
-      "balls": 41,
-      "date": "2026-11-02",
-      "drill": {
-        "balls": 35,
-        "club": "8i",
-        "name": "Pause at the top (Harmon)"
-      },
-      "grade": {
-        "grader": 2,
-        "plan_date": "2026-11-02",
-        "plan_type": "sim",
-        "results": [],
-        "summary": "not gradeable",
-        "ungraded": [
-          "Warmup: warm-up, no target",
-          "Technical: Pause at the top (Harmon): a drill: its balls count as hit, and nothing about them is graded",
-          "Benchmark: wedges: several distances, and the export does not say which ball was aimed at which",
-          "Benchmark: random test: graded on proximity, which the export does not record",
-          "Benchmark: long clubs: a carry record for four clubs, not a pass or fail",
-          "driver corridor: no drives in this session had a side offset recorded",
-          "carry accuracy against the prescribed number: the export records no intended target, so only consistency can be measured, not accuracy"
-        ]
-      },
-      "id": "29b913831228",
-      "label": "8i block"
     }
   ],
-  "sessions_30d": 13,
-  "sessions_n": 14,
+  "sessions_30d": 5,
+  "sessions_n": 15,
   "unit_evidence": [
     "Stored shots normalized by trackman_parse to yards and mph; source units retained separately."
   ],
