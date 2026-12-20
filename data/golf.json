@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "revisions": [
   {
    "date": "2025-12-27",
@@ -1614,8 +1614,8 @@
  },
  "courses_played": 83,
  "arccos": {
-  "rounds": 6,
-  "last_round": "2026-11-14",
+  "rounds": 7,
+  "last_round": "2026-12-19",
   "overall": null,
   "categories": {}
  }

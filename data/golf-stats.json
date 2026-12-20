@@ -1,131 +1,149 @@
 {
- "updated": "2026-11-16",
- "source": "6 Arccos rounds, Apr 2026 to Nov 2026, 99 holes; strokes gained against a locally calibrated scratch baseline, not an independent Arccos calculation. Tee and green positions are identified; the first shot after a par-4/5 tee shot uses the fairway flag to infer fairway or rough. Other non-putting lies are assumed fairway. These assumptions affect category estimates.",
- "rounds_n": 6,
- "holes": 99,
+ "updated": "2026-12-20",
+ "source": "7 Arccos rounds, Apr 2026 to Dec 2026, 117 holes; strokes gained against a locally calibrated scratch baseline, not an independent Arccos calculation. Tee and green positions are identified; the first shot after a par-4/5 tee shot uses the fairway flag to infer fairway or rough. Other non-putting lies are assumed fairway. These assumptions affect category estimates.",
+ "rounds_n": 7,
+ "holes": 117,
  "scoring": {
-  "avg18": 85.0,
+  "avg18": 85.2,
   "vs_par": 13.8,
   "bands": {
    "eagle": 1,
-   "birdie": 6,
-   "par": 37,
-   "bogey": 34,
-   "double+": 21
+   "birdie": 8,
+   "par": 41,
+   "bogey": 43,
+   "double+": 24
   },
   "by_par": {
-   "3": 0.6,
+   "3": 0.7,
    "4": 1.0,
-   "5": 0.1
+   "5": 0.2
   },
   "par4_by_length": {
    "350-420": 0.9,
    "<350": 0.6,
-   ">420": 1.7
+   ">420": 1.5
   }
  },
  "sg": {
   "per_round": {
-   "driving": -1.6,
-   "approach": -2.9,
-   "short": -4.1,
+   "driving": -1.4,
+   "approach": -3.0,
+   "short": -3.8,
    "putting": -1.2
   },
-  "total": -9.8,
+  "total": -9.4,
   "focus": "short",
   "ci": {
    "driving": [
-    -3.2,
-    0.1
+    -2.8,
+    0.0
    ],
    "approach": [
-    -4.8,
-    -0.9
+    -4.9,
+    -1.1
    ],
    "short": [
-    -5.9,
+    -5.3,
     -2.3
    ],
    "putting": [
-    -3.1,
-    0.7
+    -2.9,
+    0.6
    ]
   }
  },
  "leaks": [
   {
    "name": "0-50 yd short game",
-   "per_round": -4.1,
-   "share": 47,
-   "basis": "80 shots"
+   "per_round": -3.8,
+   "share": 50,
+   "basis": "92 shots"
   },
   {
    "name": "Approach 75-150 yd",
-   "per_round": -2.5,
-   "share": 29,
-   "basis": "49 shots"
+   "per_round": -2.1,
+   "share": 28,
+   "basis": "55 shots"
   },
   {
    "name": "Driving penalties",
-   "per_round": -2.0,
-   "share": 23,
+   "per_round": -1.7,
+   "share": 22,
    "basis": "11 penalty tee shots; each costs about 1.0 strokes against my clean ones"
   }
  ],
  "driving": {
-  "penalties_total": 17,
+  "penalties_total": 19,
   "tee_penalties": 11,
-  "sg_round": -1.6,
-  "tee_shots": 77,
-  "driver_shots": 41,
-  "driver_median_yd": 298,
+  "sg_round": -1.4,
+  "tee_shots": 88,
+  "driver_shots": 42,
+  "driver_median_yd": 297,
   "driver_longest_yd": 372,
-  "driver_measured": 36,
+  "driver_measured": 37,
   "fairways": {
-   "hit": 34,
-   "of": 77
+   "hit": 38,
+   "of": 88
   },
   "tee_decision": {
    "clubs": [
     {
      "club": "Driver",
-     "shots": 41,
-     "sg_per_shot": -0.02,
+     "shots": 42,
+     "sg_per_shot": -0.01,
      "ci": [
-      -0.174,
-      0.137
+      -0.164,
+      0.139
      ],
      "penalty_rate": 12,
-     "median_yd": 298,
-     "measured": 36
+     "median_yd": 297,
+     "measured": 37
     },
     {
      "club": "3 wood",
-     "shots": 31,
-     "sg_per_shot": -0.09,
+     "shots": 41,
+     "sg_per_shot": -0.08,
      "ci": [
-      -0.243,
-      0.055
+      -0.199,
+      0.032
      ],
-     "penalty_rate": 6,
-     "median_yd": 255,
-     "measured": 29
+     "penalty_rate": 5,
+     "median_yd": 270,
+     "measured": 39
     }
    ],
    "verdict": {
     "better": "Driver",
     "worse": "3 wood",
     "gap_per_shot": 0.07,
-    "yards": 43,
+    "yards": 27,
     "callable": false
    }
   }
  },
  "approach": {
-  "sg_round": -2.9,
+  "sg_round": -3.0,
   "buckets": {
    "50-75": {
-    "shots": 8,
+    "shots": 9,
+    "sg_round": -0.8,
+    "ci": [
+     -1.3,
+     -0.2
+    ],
+    "thin": false
+   },
+   "75-100": {
+    "shots": 16,
+    "sg_round": -0.6,
+    "ci": [
+     -1.4,
+     0.2
+    ],
+    "thin": false
+   },
+   "100-125": {
+    "shots": 15,
     "sg_round": -0.6,
     "ci": [
      -1.1,
@@ -133,140 +151,122 @@
     ],
     "thin": false
    },
-   "75-100": {
-    "shots": 13,
-    "sg_round": -0.8,
-    "ci": [
-     -1.7,
-     -0.0
-    ],
-    "thin": false
-   },
-   "100-125": {
-    "shots": 14,
-    "sg_round": -0.6,
-    "ci": [
-     -1.2,
-     -0.0
-    ],
-    "thin": false
-   },
    "125-150": {
-    "shots": 22,
-    "sg_round": -1.1,
+    "shots": 24,
+    "sg_round": -0.9,
     "ci": [
-     -1.6,
-     -0.5
+     -1.4,
+     -0.4
     ],
     "thin": false
    },
    "150-175": {
-    "shots": 17,
-    "sg_round": -0.1,
+    "shots": 21,
+    "sg_round": -0.2,
     "ci": [
      -0.8,
-     0.6
-    ],
-    "thin": false
-   },
-   "175-200": {
-    "shots": 15,
-    "sg_round": -0.4,
-    "ci": [
-     -1.2,
      0.4
     ],
     "thin": false
    },
-   "200+": {
+   "175-200": {
     "shots": 20,
+    "sg_round": -0.7,
+    "ci": [
+     -1.6,
+     0.2
+    ],
+    "thin": false
+   },
+   "200+": {
+    "shots": 32,
     "sg_round": 0.8,
     "ci": [
-     -0.6,
-     2.1
+     -0.4,
+     2.0
     ],
     "thin": false
    }
   },
-  "gir_pct": 36,
+  "gir_pct": 35,
   "miss_dir": {
    "long": 6,
-   "left": 13,
-   "right": 9,
-   "short": 28
+   "left": 20,
+   "right": 13,
+   "short": 29
   },
-  "prox_gir_ft": 26,
+  "prox_gir_ft": 23,
   "prox_all_ft": 46,
   "dispersion": {
-   "lateral_sd": 15.2,
-   "depth_sd": 15.7,
+   "lateral_sd": 14.9,
+   "depth_sd": 14.7,
    "tendency": "left, short"
   }
  },
  "short": {
-  "sg_round": -4.1,
+  "sg_round": -3.8,
   "buckets": {
    "0-20": {
-    "shots": 40,
-    "sg_round": -1.8,
+    "shots": 47,
+    "sg_round": -1.7,
     "ci": [
-     -2.9,
-     -0.6
+     -2.7,
+     -0.7
     ],
     "thin": false
    },
    "20-35": {
-    "shots": 25,
-    "sg_round": -1.1,
+    "shots": 30,
+    "sg_round": -1.0,
     "ci": [
-     -1.9,
-     -0.2
+     -1.8,
+     -0.3
     ],
     "thin": false
    },
    "35-50": {
     "shots": 15,
-    "sg_round": -1.2,
+    "sg_round": -1.1,
     "ci": [
-     -1.8,
-     -0.7
+     -1.5,
+     -0.6
     ],
     "thin": false
    }
   },
   "updown": {
-   "made": 11,
-   "of": 55
+   "made": 14,
+   "of": 66
   },
   "updown_greenside": {
-   "made": 11,
-   "of": 37
+   "made": 14,
+   "of": 46
   },
   "updown_pitch": {
    "made": 0,
-   "of": 18
+   "of": 20
   },
   "dispersion": {
-   "lateral_sd": 7.6,
-   "depth_sd": 13.1,
+   "lateral_sd": 7.1,
+   "depth_sd": 12.3,
    "tendency": "center, pin high"
   }
  },
  "putting": {
   "sg_round": -1.2,
-  "putts_round": 32.4,
+  "putts_round": 32.5,
   "buckets": {
    "0-3": {
-    "n": 12,
-    "made_pct": 83,
+    "n": 14,
+    "made_pct": 79,
     "sg_round": -0.3,
     "made_ci": [
-     55,
-     95
+     52,
+     92
     ],
     "ci": [
-     -0.8,
-     0.3
+     -0.9,
+     0.2
     ],
     "scratch_pct": 96,
     "thin": false
@@ -274,74 +274,74 @@
    "3-5": {
     "n": 4,
     "made_pct": 25,
-    "sg_round": -0.4,
+    "sg_round": -0.3,
     "made_ci": [
      5,
      70
     ],
     "ci": [
-     -0.8,
+     -0.7,
      0.0
     ],
     "scratch_pct": 76,
     "thin": true
    },
    "5-10": {
-    "n": 16,
-    "made_pct": 38,
+    "n": 19,
+    "made_pct": 37,
     "sg_round": -0.4,
     "made_ci": [
-     18,
-     61
+     19,
+     59
     ],
     "ci": [
      -1.1,
-     0.4
+     0.3
     ],
     "scratch_pct": 48,
     "thin": false
    },
    "10-15": {
-    "n": 16,
-    "made_pct": 19,
-    "sg_round": -0.3,
+    "n": 20,
+    "made_pct": 25,
+    "sg_round": -0.1,
     "made_ci": [
-     7,
-     43
+     11,
+     47
     ],
     "ci": [
-     -0.9,
-     0.3
+     -0.8,
+     0.5
     ],
     "scratch_pct": 23,
     "thin": false
    },
    "15-25": {
-    "n": 24,
-    "made_pct": 21,
+    "n": 31,
+    "made_pct": 19,
     "sg_round": 0.3,
     "made_ci": [
      9,
-     40
+     36
     ],
     "ci": [
      -0.5,
-     1.1
+     1.0
     ],
     "scratch_pct": 12,
     "thin": false
    },
    "25-40": {
-    "n": 16,
-    "made_pct": 19,
-    "sg_round": 0.4,
+    "n": 18,
+    "made_pct": 17,
+    "sg_round": 0.3,
     "made_ci": [
-     7,
-     43
+     6,
+     39
     ],
     "ci": [
      -0.3,
-     1.2
+     0.9
     ],
     "scratch_pct": 6,
     "thin": false
@@ -355,7 +355,7 @@
      28
     ],
     "ci": [
-     -0.8,
+     -0.7,
      0.1
     ],
     "scratch_pct": 3,
@@ -364,15 +364,15 @@
   },
   "lag": {
    "10-20": {
-    "n": 30,
-    "avg_leave_ft": 1.6,
+    "n": 38,
+    "avg_leave_ft": 1.5,
     "inside3_pct": 97,
     "thin": false
    },
    "20-30": {
-    "n": 21,
-    "avg_leave_ft": 2.1,
-    "inside3_pct": 86,
+    "n": 26,
+    "avg_leave_ft": 2.5,
+    "inside3_pct": 81,
     "thin": false
    },
    "30-40": {
@@ -388,11 +388,206 @@
     "thin": false
    }
   },
-  "three_putts": 11,
-  "three_putt_first_ft": 44,
-  "two_putt_first_ft": 19
+  "three_putts": 13,
+  "three_putt_first_ft": 41,
+  "two_putt_first_ft": 18
  },
  "rounds": [
+  {
+   "date": "2026-12-19",
+   "course": "Driftwood Golf & Ranch Club",
+   "score": 86,
+   "par": 72,
+   "holes": 18,
+   "sg": {
+    "driving": -0.3,
+    "approach": -3.6,
+    "putting": -1.1,
+    "short": -2.4
+   },
+   "card": [
+    {
+     "h": 1,
+     "par": 4,
+     "yds": 396,
+     "score": 5,
+     "putts": 3,
+     "pen": 0,
+     "gir": true,
+     "sg": -0.7
+    },
+    {
+     "h": 2,
+     "par": 5,
+     "yds": 571,
+     "score": 6,
+     "putts": 1,
+     "pen": 0,
+     "gir": false,
+     "sg": -1.0
+    },
+    {
+     "h": 3,
+     "par": 3,
+     "yds": 178,
+     "score": 3,
+     "putts": 2,
+     "pen": 0,
+     "gir": true,
+     "sg": 0.4
+    },
+    {
+     "h": 4,
+     "par": 5,
+     "yds": 531,
+     "score": 6,
+     "putts": 3,
+     "pen": 0,
+     "gir": false,
+     "sg": -1.1
+    },
+    {
+     "h": 5,
+     "par": 4,
+     "yds": 445,
+     "score": 5,
+     "putts": 1,
+     "pen": 0,
+     "gir": false,
+     "sg": -0.5
+    },
+    {
+     "h": 6,
+     "par": 3,
+     "yds": 228,
+     "score": 3,
+     "putts": 1,
+     "pen": 0,
+     "gir": false,
+     "sg": 0.7
+    },
+    {
+     "h": 7,
+     "par": 5,
+     "yds": 473,
+     "score": 4,
+     "putts": 1,
+     "pen": 0,
+     "gir": false,
+     "sg": 0.6
+    },
+    {
+     "h": 8,
+     "par": 3,
+     "yds": 331,
+     "score": 5,
+     "putts": 2,
+     "pen": 0,
+     "gir": false,
+     "sg": -0.8
+    },
+    {
+     "h": 9,
+     "par": 5,
+     "yds": 587,
+     "score": 5,
+     "putts": 2,
+     "pen": 0,
+     "gir": true,
+     "sg": 0.1
+    },
+    {
+     "h": 10,
+     "par": 5,
+     "yds": 547,
+     "score": 4,
+     "putts": 2,
+     "pen": 0,
+     "gir": true,
+     "sg": 0.9
+    },
+    {
+     "h": 11,
+     "par": 4,
+     "yds": 405,
+     "score": 5,
+     "putts": 2,
+     "pen": 0,
+     "gir": false,
+     "sg": -0.6
+    },
+    {
+     "h": 12,
+     "par": 5,
+     "yds": 476,
+     "score": 6,
+     "putts": 2,
+     "pen": 0,
+     "gir": false,
+     "sg": -1.4
+    },
+    {
+     "h": 13,
+     "par": 3,
+     "yds": 246,
+     "score": 4,
+     "putts": 2,
+     "pen": 0,
+     "gir": false,
+     "sg": -0.2
+    },
+    {
+     "h": 14,
+     "par": 3,
+     "yds": 335,
+     "score": 4,
+     "putts": 2,
+     "pen": 0,
+     "gir": true,
+     "sg": 0.2
+    },
+    {
+     "h": 15,
+     "par": 5,
+     "yds": 598,
+     "score": 7,
+     "putts": 2,
+     "pen": 1,
+     "gir": false,
+     "sg": -1.9
+    },
+    {
+     "h": 16,
+     "par": 3,
+     "yds": 184,
+     "score": 6,
+     "putts": 2,
+     "pen": 1,
+     "gir": false,
+     "sg": -2.6
+    },
+    {
+     "h": 17,
+     "par": 3,
+     "yds": 261,
+     "score": 4,
+     "putts": 2,
+     "pen": 0,
+     "gir": false,
+     "sg": -0.1
+    },
+    {
+     "h": 18,
+     "par": 4,
+     "yds": 439,
+     "score": 4,
+     "putts": 1,
+     "pen": 0,
+     "gir": false,
+     "sg": 0.5
+    }
+   ]
+  },
   {
    "date": "2026-11-14",
    "course": "Twin Creeks GC",
@@ -1480,7 +1675,8 @@
   "checked": true,
   "problems": [],
   "warnings": [
-   "2026-11-14 hole 10: a driver recorded at 31 yd (expected 120 to 400) - probably the wrong club tag"
+   "2026-11-14 hole 10: a driver recorded at 31 yd (expected 120 to 400) - probably the wrong club tag",
+   "1 round(s) could not be checked against a GHIN scorecard (2026-12-19): no hole-by-hole card was posted, so their shot data is taken on trust."
   ],
   "excluded_rounds": []
  }

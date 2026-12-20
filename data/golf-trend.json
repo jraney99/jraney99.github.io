@@ -43,5 +43,20 @@
   "scoring": 85.0,
   "gir": 36,
   "putts": 32.4
+ },
+ {
+  "date": "2026-12-20",
+  "rounds": 7,
+  "holes": 117,
+  "sg": {
+   "driving": -1.4,
+   "approach": -3.0,
+   "short": -3.8,
+   "putting": -1.2
+  },
+  "total": -9.4,
+  "scoring": 85.2,
+  "gir": 35,
+  "putts": 32.5
  }
 ]
