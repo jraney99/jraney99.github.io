@@ -2,6 +2,13 @@
  "note": "Synced from Spotify. Set \"hidden\": true to keep a show off the page.",
  "shows": [
   {
+   "name": "a16z Frontier show",
+   "publisher": "a16z crypto, Robert Hackett, Sonal Chokshi",
+   "url": "https://open.spotify.com/show/7pMZvsNXEnb0CYcPiDQywE",
+   "added": "2026-12-21",
+   "hidden": false
+  },
+  {
    "name": "No Laying Up - Golf Podcast",
    "publisher": "NoLayingUp.com",
    "url": "https://open.spotify.com/show/3s3ihp9OHKAMuc46RitVPj",
