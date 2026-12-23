@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "revisions": [
   {
    "date": "2025-12-27",
@@ -104,13 +104,192 @@
   {
    "date": "2026-11-15",
    "index": "4.0"
+  },
+  {
+   "date": "2026-12-20",
+   "index": "3.9"
   }
  ],
- "rounds_posted": 28,
- "rounds_last_12_months": 25,
+ "rounds_posted": 29,
+ "rounds_last_12_months": 26,
  "best_differential": -2.0,
- "scoring_rounds": 22,
+ "scoring_rounds": 23,
  "recent_rounds": [
+  {
+   "date": "2026-12-19",
+   "holes": 18,
+   "course": "Driftwood Golf and Ranch Club",
+   "score": 86,
+   "raw": 86,
+   "differential": 6.0,
+   "card": [
+    {
+     "h": 1,
+     "par": 4,
+     "adj": 5,
+     "raw": 5,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 2,
+     "par": 5,
+     "adj": 6,
+     "raw": 6,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 3,
+     "par": 3,
+     "adj": 3,
+     "raw": 3,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 4,
+     "par": 4,
+     "adj": 6,
+     "raw": 6,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 5,
+     "par": 4,
+     "adj": 5,
+     "raw": 5,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 6,
+     "par": 3,
+     "adj": 3,
+     "raw": 3,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 7,
+     "par": 4,
+     "adj": 4,
+     "raw": 4,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 8,
+     "par": 4,
+     "adj": 5,
+     "raw": 5,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 9,
+     "par": 5,
+     "adj": 5,
+     "raw": 5,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 10,
+     "par": 5,
+     "adj": 4,
+     "raw": 4,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 11,
+     "par": 4,
+     "adj": 5,
+     "raw": 5,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 12,
+     "par": 4,
+     "adj": 6,
+     "raw": 6,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 13,
+     "par": 3,
+     "adj": 4,
+     "raw": 4,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 14,
+     "par": 4,
+     "adj": 4,
+     "raw": 4,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 15,
+     "par": 5,
+     "adj": 7,
+     "raw": 7,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 16,
+     "par": 4,
+     "adj": 6,
+     "raw": 6,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 17,
+     "par": 3,
+     "adj": 4,
+     "raw": 4,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    },
+    {
+     "h": 18,
+     "par": 4,
+     "adj": 4,
+     "raw": 4,
+     "putts": null,
+     "fw": null,
+     "gir": null
+    }
+   ],
+   "tee": "Skull",
+   "rating": 78.3,
+   "slope": 145
+  },
   {
    "date": "2026-11-14",
    "holes": 18,
@@ -1279,181 +1458,6 @@
    "tee": "Blue",
    "rating": 71.5,
    "slope": 137
-  },
-  {
-   "date": "2026-04-15",
-   "holes": 18,
-   "course": "Arlington Golf Association - Texas Rangers Golf Club",
-   "score": 88,
-   "raw": 91,
-   "differential": 12.2,
-   "card": [
-    {
-     "h": 1,
-     "par": 5,
-     "adj": 7,
-     "raw": 7,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 2,
-     "par": 4,
-     "adj": 6,
-     "raw": 8,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 3,
-     "par": 3,
-     "adj": 3,
-     "raw": 3,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 4,
-     "par": 4,
-     "adj": 7,
-     "raw": 7,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 5,
-     "par": 4,
-     "adj": 6,
-     "raw": 6,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 6,
-     "par": 3,
-     "adj": 4,
-     "raw": 4,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 7,
-     "par": 4,
-     "adj": 4,
-     "raw": 4,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 8,
-     "par": 4,
-     "adj": 6,
-     "raw": 7,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 9,
-     "par": 5,
-     "adj": 6,
-     "raw": 6,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 10,
-     "par": 4,
-     "adj": 4,
-     "raw": 4,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 11,
-     "par": 3,
-     "adj": 4,
-     "raw": 4,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 12,
-     "par": 4,
-     "adj": 5,
-     "raw": 5,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 13,
-     "par": 5,
-     "adj": 3,
-     "raw": 3,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 14,
-     "par": 4,
-     "adj": 5,
-     "raw": 5,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 15,
-     "par": 3,
-     "adj": 3,
-     "raw": 3,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 16,
-     "par": 4,
-     "adj": 6,
-     "raw": 6,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 17,
-     "par": 4,
-     "adj": 5,
-     "raw": 5,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    },
-    {
-     "h": 18,
-     "par": 5,
-     "adj": 4,
-     "raw": 4,
-     "putts": null,
-     "fw": null,
-     "gir": null
-    }
-   ],
-   "tee": "Black",
-   "rating": 73.7,
-   "slope": 132
   }
  ],
  "course_history": [
@@ -1513,9 +1517,9 @@
   },
   {
    "course": "Driftwood Golf and Ranch Club",
-   "rounds": 3,
+   "rounds": 4,
    "first": "2026-03-11",
-   "last": "2026-03-13"
+   "last": "2026-12-19"
   },
   {
    "course": "Austin Country Club",
@@ -1586,16 +1590,16 @@
  ],
  "by_par": {
   "3": {
-   "holes": 93,
-   "avg_over_par": 0.8
+   "holes": 97,
+   "avg_over_par": 0.78
   },
   "4": {
-   "holes": 225,
+   "holes": 235,
    "avg_over_par": 0.94
   },
   "5": {
-   "holes": 78,
-   "avg_over_par": 0.47
+   "holes": 82,
+   "avg_over_par": 0.48
   }
  },
  "tracked": {
