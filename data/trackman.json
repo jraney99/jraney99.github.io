@@ -1,5 +1,5 @@
 {
-  "balls_30d": 69,
+  "balls_30d": 39,
   "balls_total": 841,
   "clubs": [
     {
@@ -397,7 +397,7 @@
       "title": "Driver: Nov 19 against your measuring day (Oct 29)"
     }
   },
-  "generated": "2026-12-21",
+  "generated": "2026-12-25",
   "problems": [],
   "session_stats": [
     {
@@ -1657,7 +1657,7 @@
       "label": "Mixed session"
     }
   ],
-  "sessions_30d": 2,
+  "sessions_30d": 1,
   "sessions_n": 15,
   "unit_evidence": [
     "Stored shots normalized by trackman_parse to yards and mph; source units retained separately."
