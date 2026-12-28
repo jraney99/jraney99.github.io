@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "revisions": [
   {
    "date": "2025-12-27",
@@ -1620,7 +1620,12 @@
  "arccos": {
   "rounds": 7,
   "last_round": "2026-12-19",
-  "overall": null,
-  "categories": {}
+  "overall": -9.4,
+  "categories": {
+   "Driving": -1.4,
+   "Approach": -3.0,
+   "Short Game": -3.8,
+   "Putting": -1.2
+  }
  }
 }

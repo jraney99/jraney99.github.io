@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "source": "7 Arccos rounds, Apr 2026 to Dec 2026, 117 holes; strokes gained against a locally calibrated scratch baseline, not an independent Arccos calculation. Tee and green positions are identified; the first shot after a par-4/5 tee shot uses the fairway flag to infer fairway or rough. Other non-putting lies are assumed fairway. These assumptions affect category estimates.",
  "rounds_n": 7,
  "holes": 117,
@@ -33,6 +33,10 @@
   },
   "total": -9.4,
   "focus": "short",
+  "by_100": {
+   "outside": -3.0,
+   "inside": -6.3
+  },
   "ci": {
    "driving": [
     -2.8,
@@ -197,6 +201,12 @@
   },
   "prox_gir_ft": 23,
   "prox_all_ft": 46,
+  "leave_150": {
+   "median_ft": 46,
+   "shots": 32,
+   "thin": false,
+   "from": "125-175 yd, tee or fairway (fairway inferred), no penalty balls"
+  },
   "dispersion": {
    "lateral_sd": 14.9,
    "depth_sd": 14.7,
