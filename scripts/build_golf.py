@@ -211,6 +211,17 @@ EXPLAIN = {'index': ('What a Handicap Index is',
           'The median distance from the ball to the hole after an approach: half the measured results finish '
           'closer, half farther away. The all-approach sample also includes shots that missed the green. '
           'This affects the next shot, but does not by itself diagnose putting skill.'),
+ 'leave150': ('Median leave from 150 yards',
+              'Mark Broadie\'s one number for a mid-handicapper: approach shots that start 125 to 175 yards '
+              'from the hole, off the tee or fairway, sorted from closest finish to farthest, and the middle '
+              'one taken. Penalty balls are left out. Arccos does not record the lie, so "fairway" is inferred. '
+              'The PGA Tour figure of about 23 feet is Broadie\'s, reported by golf.com; it is a tour '
+              'comparison, not the scratch model.'),
+ 'split100': ('Outside and inside 100 yards',
+              'The same strokes gained, split by where each shot started: more than 100 yards from the hole '
+              '(tee shots and long approaches), or inside 100 yards (wedges, chips, bunker shots and every '
+              'putt). Mark Broadie finds that a typical golfer going from 90 to 80 gains about two-thirds of '
+              'the ten strokes outside 100 yards.'),
  'dispersion': ('Dispersion and miss tendency',
                 'Dispersion describes how widely shots scatter. On the course, lateral and depth figures are '
                 'sample standard deviations in yards, not a guaranteed percentage within a target. The '
@@ -309,6 +320,7 @@ EX_LABEL = {
     'expected': 'Expected strokes', 'sg': 'Strokes gained', 'categories': 'Why they add up',
     'range': 'The ranges', 'thin': 'Too few to read', 'gir': 'Greens in regulation',
     'updown': 'Up and down', 'prox': 'Proximity', 'dispersion': 'Dispersion',
+    'leave150': 'Leave from 150', 'split100': 'Outside and inside 100',
     'threeputt': 'Three-putts', 'leak': 'Leaks', 'penalty': 'Penalty cost',
     'plans': 'How practice follows', 'adjusted': 'Raw and adjusted', 'makerate': 'Make rate',
     'swingweight': 'Swingweight', 'lie': 'Lie angle', 'carry': 'Carry', 'smash': 'Ball speed',
@@ -577,8 +589,24 @@ def sg_card(stats):
     inner = (f'    <div class="sg-total"><div><span class="lbl">Total SG</span><p>Per round vs scratch</p></div>'
              f'<span class="num num--lg">{sg(stats["sg"]["total"])}</span></div>\n'
              f'    <div class="sg-tiles">{"".join(tiles)}</div>\n'
-             f'    <p class="sg-line"><b>{worst_name}</b> is my biggest opportunity.</p>')
-    return card('Strokes gained breakdown', inner, cls='gcard--sg', explain=('sg', 'range'))
+             f'    <p class="sg-line"><b>{worst_name}</b> is my biggest opportunity.</p>'
+             + split_line(stats))
+    return card('Strokes gained breakdown', inner, cls='gcard--sg',
+                explain=('sg', 'range') + (('split100',) if split_line(stats) else ()))
+
+
+def split_line(stats):
+    """Broadie's outside/inside 100 yd split, under the four tiles. Absent until the calculator
+    publishes it; then one sentence with the share, only when both halves are losses."""
+    b = (stats.get('sg') or {}).get('by_100') or {}
+    out, inn = b.get('outside'), b.get('inside')
+    if out is None or inn is None:
+        return ''
+    share = (f' {round(inn / (out + inn) * 100)}% of my gap is inside 100 yards; for a typical golfer '
+             'going from 90 to 80, Mark Broadie finds about two-thirds of the gain comes from outside it.'
+             if out < 0 and inn < 0 else '')
+    return (f'\n    <p class="sg-line">Outside 100 yd <b>{sg(out)}</b> · inside 100 yd, putts included '
+            f'<b>{sg(inn)}</b>.{share}</p>')
 
 
 
@@ -688,6 +716,16 @@ def page_driving(stats, g):
     return dash(tiles + tee_card)
 
 
+def leave_tile(a):
+    """Broadie's median leave from 125-175 yd. No tile until the calculator publishes it, and a
+    thin sample says so rather than posing as a settled number."""
+    lv = a.get('leave_150') or {}
+    if lv.get('median_ft') is None:
+        return []
+    sub = f'{lv["shots"]} shots off tee or fairway · PGA Tour about 23 ft'
+    return [kpi('From 150 yd', f'{lv["median_ft"]} ft', sub + (' · too few to read' if lv.get('thin') else ''))]
+
+
 def page_approach(stats, g):
     a = stats['approach']
     rows = ''.join(drow(f'{b}', rbar(abs(v['sg_round']) / 2.5, 'ok' if v['sg_round'] > 0 else ''),
@@ -704,12 +742,14 @@ def page_approach(stats, g):
     tiles = kpi_row([kpi('Greens in regulation', f'{a["gir_pct"]}%', 'on in par minus two strokes'),
                      kpi('Approach shots', sum(v['shots'] for v in a['buckets'].values()), 'from more than 50 yd'),
                      kpi('Proximity, greens hit', f'{a["prox_gir_ft"]} ft', 'median distance to the hole'),
-                     kpi('Proximity, all', f'{a["prox_all_ft"]} ft', 'counting the misses')],
+                     kpi('Proximity, all', f'{a["prox_all_ft"]} ft', 'counting the misses')]
+                    + leave_tile(a),
                     'Approach numbers')
     mid = card('Strokes gained by starting distance (yd)', f'    <ul class="drows">{rows}</ul>'
                '<p class="vs-note">Contribution per 18 holes, not per shot. Negative means strokes lost; '
                'small samples are marked. Miss-direction counts use eligible approach finishes; GIR is a percentage of holes.</p>', explain=('sg', 'thin'))
-    right = card('Where approach shots finish', missgrid, cls='gcard--center', explain=('gir', 'prox', 'dispersion'))
+    right = card('Where approach shots finish', missgrid, cls='gcard--center',
+                 explain=('gir', 'prox', 'dispersion') + (('leave150',) if leave_tile(a) else ()))
     return dash(tiles + pair(mid, right))
 
 
