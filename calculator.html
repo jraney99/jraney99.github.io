@@ -50,7 +50,7 @@
     <div class="doc-head__inner">
       <a class="back" href="index.html#work">← All work</a>
       <h1>ERCOT power cost calculator</h1>
-      <p class="dek">Every hour of <span data-fact="ercot.year">2025</span> at a Texas trading hub. Pick a site size and the price where you’d rather shut down than keep running, and see what the year would have cost.</p>
+      <p class="dek">Every hour of <span data-fact="ercot.year">2026</span> at a Texas trading hub. Pick a site size and the price where you’d rather shut down than keep running, and see what the year would have cost.</p>
     </div>
   </header>
 
@@ -91,7 +91,7 @@
 
       <div class="calc__results">
         <noscript><p>This calculator needs JavaScript to update its results. Enable JavaScript and reload, or read the calculation method and download the hourly data below.</p></noscript>
-        <p class="calc__summary" id="summary" aria-live="polite">Loading <span data-fact="ercot.year">2025</span> prices…</p>
+        <p class="calc__summary" id="summary" aria-live="polite">Loading <span data-fact="ercot.year">2026</span> prices…</p>
 
         <dl class="figures figures--3" id="figures">
           <div><dt>Power cost, always on</dt><dd id="f-always">…</dd></div>
@@ -105,7 +105,7 @@
         <figure class="exhibit">
           <figcaption class="exhibit__head">
             <span class="label">Exhibit 1</span>
-            <span class="exhibit__title" id="hours-title">Every hour of <span data-fact="ercot.year">2025</span> at the West hub, by day and time of day</span>
+            <span class="exhibit__title" id="hours-title">Every hour of <span data-fact="ercot.year">2026</span> at the West hub, by day and time of day</span>
           </figcaption>
           <div class="hours" id="hours" role="img" aria-label="Every hour of the year at the West hub, colored by price."></div>
           <ul class="hours__legend" aria-hidden="true">
@@ -119,7 +119,7 @@
         <figure class="exhibit">
           <figcaption class="exhibit__head">
             <span class="label">Exhibit 2</span>
-            <span class="exhibit__title" id="curve-title">Every hour of <span data-fact="ercot.year">2025</span>, most expensive first</span>
+            <span class="exhibit__title" id="curve-title">Every hour of <span data-fact="ercot.year">2026</span>, most expensive first</span>
           </figcaption>
           <ul class="legend" aria-hidden="true">
             <li><span class="key"></span>Hourly price</li>
@@ -155,7 +155,7 @@
     <section class="doc-section" aria-labelledby="c-how">
       <h2 id="c-how">How it works</h2>
       <div class="prose">
-        <p>For each of the <span data-fact="ercot.hours_in_year">8,760</span> hours in <span data-fact="ercot.year">2025</span>, the site either runs or it doesn’t. If it runs, it pays that hour’s price for every megawatt it draws:</p>
+        <p>For each of the <span data-fact="ercot.hours_in_year">8,760</span> hours in <span data-fact="ercot.year">2026</span>, the site either runs or it doesn’t. If it runs, it pays that hour’s price for every megawatt it draws:</p>
         <p class="formula">Cost of an hour = price ($/MWh) × site size (MW) × 1 hour</p>
         <p>If the price is above the shut-off point, the site sits out that hour and pays nothing.</p>
         <p>Because the year’s spikes are packed into a small number of hours, a site can skip most of them while giving up very little running time. The savings per megawatt don’t depend on the size of the site, so “saved per MW” works as a rough price for being able to shut off.</p>
@@ -173,7 +173,7 @@
     <section class="doc-section" aria-labelledby="c-src">
       <h2 id="c-src">Source</h2>
       <div class="prose">
-        <p>ERCOT, <a href="https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER">Historical RTM Load Zone and Hub Prices</a> (NP6-785-ER), <span data-fact="ercot.year">2025</span> file, published <span data-fact="ercot.published">January 1, 2026</span>. Real-time settlement point prices at each hub, averaged from 15-minute intervals to hours, in Central Time. The processed data is in <a href="assets/data/ercot.js">ercot.js</a> if you want to check my math.</p>
+        <p>ERCOT, <a href="https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER">Historical RTM Load Zone and Hub Prices</a> (NP6-785-ER), <span data-fact="ercot.year">2026</span> file, published <span data-fact="ercot.published">January 1, 2027</span>. Real-time settlement point prices at each hub, averaged from 15-minute intervals to hours, in Central Time. The processed data is in <a href="assets/data/ercot.js">ercot.js</a> if you want to check my math.</p>
       </div>
     </section>
 
